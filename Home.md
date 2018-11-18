@@ -9,6 +9,8 @@ Welcome to the itos_qlik wiki!
 
 # Items Not to Share:
 
-- Actual data sets other than a sample data or links to the public data sets
-- Sensitive information
-    - Client information
+- Actual data sets other than a sample data set or links to the public data sets
+- Sensitive information; Examples include but not limited to:
+    - Client contact information
+    - Passwords for any kinds
+
